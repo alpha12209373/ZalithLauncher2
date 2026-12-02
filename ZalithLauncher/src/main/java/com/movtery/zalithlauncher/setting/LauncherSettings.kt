@@ -18,7 +18,7 @@
 
 package com.movtery.zalithlauncher.setting
 
-import android.os.Build
+
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
 import com.materialkolor.PaletteStyle
@@ -35,10 +35,9 @@ object LauncherSettings : SettingsRegistry() {
      * Android 12+ 默认动态主题色
      */
     val launcherColorTheme = enumSetting(
-        "launcherColorTheme",
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) ColorThemeType.DYNAMIC
-        else ColorThemeType.EMBERMIRE
-    )
+    "launcherColorTheme",
+    ColorThemeType.VERDANT_DAWN
+)
 
     /**
      * 自定义颜色主题色
